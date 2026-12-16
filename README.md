@@ -1,2 +1,2 @@
-# pagian del proyecto 
+# pagina del proyecto 
 https://merry-christmas-26.vercel.app/
